@@ -1,0 +1,26 @@
+h1{
+    color:rgb(52, 82, 82);
+}
+body{
+    background-color:lightgray;
+}
+.temp-btn {
+    background-color: white;
+    color: rgb(52, 82, 82);
+}
+
+.weight-btn {
+    background-color: white;
+    color: rgb(52, 82, 82);
+}
+
+.distance-btn {
+    background-color: white;
+    color: rgb(52, 82, 82);
+}
+#wgt{
+    background-color: white;
+}
+#distance{
+    background-color: white;
+}
