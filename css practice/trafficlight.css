@@ -1,0 +1,93 @@
+ #trafficsignal{
+    background-color: black;
+    border: 2px solid white;
+    width: 130px;
+    
+    justify-items: center;
+    height: 350px;
+    align-items: center;
+    padding-top: 10px;
+   
+    }
+
+
+  #yellow{
+    background-color: rgb(234, 216, 26);
+    border: 2px solid white;
+    border-radius: 50%;
+    height:100px;
+    margin-left: 14px;
+    width:100px;
+    
+    margin-bottom: 10px;
+    }
+      #yellow:hover{
+    background-color: yellow;
+    border: 2px solid white;
+    border-radius: 50%;
+    height:100px;
+    
+    width:100px;
+    
+    margin-bottom: 10px;
+    }
+    
+  #green{
+    background-color:green;
+    border: 2px solid white;
+    border-radius: 50%;
+    margin-left: 14px;
+    height:100px;
+   
+    width:100px;
+    }
+#green:hover{
+    background-color: rgb(99, 230, 72);
+    border: 2px solid white;
+    border-radius: 50%;
+    height:100px;
+   
+    width:100px;
+    }
+  #red{
+    background-color: rgb(201, 15, 15);
+    margin-bottom: 10px;
+    border: 2px solid white;
+    border-radius: 50%;
+    height:100px;
+    margin-left: 14px;
+    width:100px;
+    }
+  #red:hover{
+    background-color: red;
+    margin-bottom: 10px;
+    border: 2px solid white;
+    border-radius: 50%;
+    height:100px;
+    width:100px;
+    }
+
+  body{
+    background-color: rgb(17, 221, 248);
+    align-items: center;
+    display:flex;
+    flex-direction: column;
+  }
+  #stick{
+    background-color: black;
+    width: 20px;
+    height: 300px;
+    margin-left:5px;
+    border: 2px solid white;
+    border-radius: 10px;
+  }
+  h1{
+    color: white;
+    text-align: center;
+  }
+  h1:hover{
+    color: blue;
+    text-align: center;
+  }
+
+ 
